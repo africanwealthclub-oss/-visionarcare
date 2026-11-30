@@ -15,7 +15,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 - The page is a single App Router route in `app/page.tsx`.
 - WhatsApp CTAs use a prefilled message and the phone CTA uses `+254 711 843 542`.
-- The existing `Logo sample.png` was retained in the repository and copied to `public/visionar-care-logo.png` for future use.
+- The supplied logo artwork was converted into transparent PNG assets for the light header, dark footer and primary public logo path.
 - Property photography uses optimized Unsplash URLs and native lazy loading.
 - Replace placeholder availability, testimonials and opening hours with confirmed business details before launch.
 
